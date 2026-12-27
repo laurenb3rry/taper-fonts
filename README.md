@@ -28,7 +28,7 @@ When you open a book, the Kindle reads the whole `.ttf` (+ `GSUB`) and applies t
 1. **Download the fonts:** Click **Code → Download ZIP** at the top of this page, or open any folder inside `fonts/` and download the `.ttf` files you want.
 2. **Connect your Kindle via USB:**
    - **Windows & older Kindles (pre-2024):** Your Kindle will show up like a normal USB drive. Open it and go to the `fonts` folder.
-   - **macOS with 2024+ Kindles (12th gen Paperwhite, Colorsoft, Scribe, etc.):** Newer Kindles use MTP and won't show up in Finder. Download Amazon's official [Send to Kindle](https://www.amazon.com/sendtokindle) app (and open its built-in **USB File Manager**) or use **OpenMTP** to access the Kindle's `fonts` folder.
+   - **macOS with 2024+ Kindles (12th gen Paperwhite, Colorsoft, Scribe, etc.):** Newer Kindles use MTP and won't show up in Finder. Download Amazon's official [Send to Kindle](https://www.amazon.com/sendtokindle/mac) app. You want to open the 2nd option 'Send to Kindle app for Mac' and click on the yellow button. Once downloaded, click 'Open USB File Manager' in the top right. A Finder-like window will open showing your Kindle's folders. We care about the `fonts` folder.
 3. **Drop in the `.ttf` files:** Copy all four `.ttf` files (`Regular`, `Italic`, `Bold`, `BoldItalic`) for each font you want directly into the Kindle's `fonts` folder.
    - Copy *only* the `.ttf` files—leave `OFL.txt` and `.zip` files out, and don't put them inside subfolders.
    - *(Why 4 files? `Regular` and `Italic` have the weight-tapering rules for body text, while `Bold` and `BoldItalic` stay solid bold so chapter titles and bolded text still look normal.)*
